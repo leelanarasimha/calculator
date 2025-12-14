@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="@color/background_color"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar_layout"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/bar_color"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:title="Calculator"
+            app:titleTextColor="@color/white" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <TextView
+        android:id="@+id/text_view_history"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginTop="22dp"
+        android:autoSizeMaxTextSize="50sp"
+        android:autoSizeMinTextSize="12sp"
+        android:autoSizeStepGranularity="2sp"
+        android:text="99999999999999999999999999999999999999"
+        android:autoSizeTextType="uniform"
+        android:background="@color/background_color"
+        android:gravity="center|end"
+        android:textColor="@color/text_color"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/app_bar_layout" />
+
+    <TextView
+        android:id="@+id/text_view_result"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="112dp"
+        android:autoSizeMaxTextSize="75sp"
+        android:autoSizeMinTextSize="18sp"
+        android:autoSizeStepGranularity="2sp"
+        android:autoSizeTextType="uniform"
+        android:background="@color/background_color"
+        android:gravity="center|end"
+        android:textColor="@color/text_color"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/app_bar_layout" />
+
+
+    <GridLayout
+        android:id="@+id/grid_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="AC"
+            android:id="@+id/btnAC"
+            android:textColor="@color/orange_color"
+            android:background="@color/background_color"
+            android:layout_row="0"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="DEL"
+            android:id="@+id/btnDEL"
+            android:textColor="@color/orange_color"
+            android:background="@color/background_color"
+            android:layout_row="0"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="/"
+            android:id="@+id/btndiv"
+            android:textColor="@color/orange_color"
+            android:background="@color/background_color"
+            android:layout_row="0"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="*"
+            android:id="@+id/btnmul"
+            android:textColor="@color/orange_color"
+            android:background="@color/background_color"
+            android:layout_row="0"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="7"
+            android:id="@+id/btnseven"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="1"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="8"
+            android:id="@+id/btneight"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="1"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="9"
+            android:id="@+id/btnnine"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="1"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="-"
+            android:id="@+id/btnminus"
+            android:textColor="@color/orange_color"
+            android:background="@color/background_color"
+            android:layout_row="1"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="4"
+            android:id="@+id/btnfour"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="2"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="5"
+            android:id="@+id/btnfive"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="2"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="6"
+            android:id="@+id/btnsix"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="2"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="+"
+            android:id="@+id/btnplus"
+            android:textColor="@color/orange_color"
+            android:background="@color/background_color"
+            android:layout_row="2"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="1"
+            android:id="@+id/btnone"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="3"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="2"
+            android:id="@+id/btntwo"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="3"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="3"
+            android:id="@+id/btnthree"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="3"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnequal"
+            android:layout_height="164dp"
+            android:layout_row="3"
+            android:layout_rowSpan="2"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            android:background="@color/orange_color"
+            android:text="="
+            android:textColor="@color/white"
+            android:textSize="30sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="."
+            android:id="@+id/btndot"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="4"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_height="80dp"
+            android:textSize="30sp"
+            android:text="0"
+            android:id="@+id/btnzero"
+            android:textColor="@color/text_color"
+            android:background="@color/background_color"
+            android:layout_row="4"
+            android:layout_column="1"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="1"
+            />
+    </GridLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
